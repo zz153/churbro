@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-07-29T14:58:09.537164",
-  "total_products": 1605,
+  "last_updated": "2026-12-13T11:47:13.482614",
+  "total_products": 893,
   "stores": [
     "New World",
-    "PAK'nSAVE",
-    "Woolworths"
+    "PAK'nSAVE"
   ],
   "price_range": {
-    "min": 2.19,
-    "max": 75.99
+    "min": 2.25,
+    "max": 110.99
   }
 }
