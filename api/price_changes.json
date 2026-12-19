@@ -1,1769 +1,702 @@
 {
-  "generated_at": "2026-12-14T12:42:05.161947",
-  "today": "2026-12-14",
-  "compared_to": "2026-12-13",
+  "generated_at": "2026-12-20T08:15:40.292964",
+  "today": "2026-12-20",
+  "compared_to": "2026-12-14",
   "summary": {
-    "price_drops": 144,
-    "price_increases": 126,
-    "new_products": 517,
-    "dropped_products": 107
+    "price_drops": 1,
+    "price_increases": 2,
+    "new_products": 92,
+    "dropped_products": 512
   },
   "price_drops": [
     {
-      "store": "New World",
-      "name": "Lamb Leg Roast kg",
-      "brand": NaN,
-      "old_price": 26.49,
-      "new_price": 16.99,
-      "change": -9.5,
-      "change_pct": -35.9,
-      "unit_type": "kg",
-      "price_per_kg": 16.99
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Trusty BBQ Pre-Cooked Sausages 2kg",
-      "brand": NaN,
-      "old_price": 23.69,
-      "new_price": 14.99,
-      "change": -8.7,
-      "change_pct": -36.7,
-      "unit_type": "ea",
-      "price_per_kg": 7.5
-    },
-    {
-      "store": "New World",
-      "name": "Brink's Chicken Tenderloins kg",
-      "brand": NaN,
-      "old_price": 23.99,
-      "new_price": 15.99,
-      "change": -8.0,
-      "change_pct": -33.3,
-      "unit_type": "kg",
-      "price_per_kg": 15.99
-    },
-    {
-      "store": "New World",
-      "name": "Brinks Crumbed Chicken Tenderloins kg",
-      "brand": NaN,
-      "old_price": 23.99,
-      "new_price": 15.99,
-      "change": -8.0,
-      "change_pct": -33.3,
-      "unit_type": "kg",
-      "price_per_kg": 15.99
-    },
-    {
-      "store": "New World",
-      "name": "Chicken Tenderloins kg",
-      "brand": NaN,
-      "old_price": 23.99,
-      "new_price": 15.99,
-      "change": -8.0,
-      "change_pct": -33.3,
-      "unit_type": "kg",
-      "price_per_kg": 15.99
-    },
-    {
-      "store": "New World",
-      "name": "Bird & Barrow Chicken Tenderloins kg",
-      "brand": NaN,
-      "old_price": 26.99,
-      "new_price": 18.99,
-      "change": -8.0,
-      "change_pct": -29.6,
-      "unit_type": "kg",
-      "price_per_kg": 18.99
-    },
-    {
-      "store": "New World",
-      "name": "Fast Fry Beef Porterhouse Steak kg",
-      "brand": NaN,
-      "old_price": 41.99,
-      "new_price": 35.99,
-      "change": -6.0,
-      "change_pct": -14.3,
-      "unit_type": "kg",
-      "price_per_kg": 35.99
-    },
-    {
-      "store": "New World",
-      "name": "NZ Beef Porterhouse Steak kg",
-      "brand": NaN,
-      "old_price": 41.99,
-      "new_price": 35.99,
-      "change": -6.0,
-      "change_pct": -14.3,
-      "unit_type": "kg",
-      "price_per_kg": 35.99
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Garlic, Parsley & Thyme Stuffing Frozen Boneless Roast Turkey 1.8kg",
-      "brand": NaN,
-      "old_price": 65.99,
-      "new_price": 60.99,
-      "change": -5.0,
-      "change_pct": -7.6,
-      "unit_type": "ea",
-      "price_per_kg": 33.88
-    },
-    {
-      "store": "New World",
-      "name": "Bird & Barrow Free Range Chicken Drums kg",
-      "brand": NaN,
-      "old_price": 12.99,
-      "new_price": 7.99,
-      "change": -5.0,
-      "change_pct": -38.5,
-      "unit_type": "kg",
-      "price_per_kg": 7.99
-    },
-    {
-      "store": "New World",
-      "name": "NZ Premium Beef Mince kg",
-      "brand": NaN,
-      "old_price": 27.99,
-      "new_price": 22.99,
-      "change": -5.0,
-      "change_pct": -17.9,
-      "unit_type": "kg",
-      "price_per_kg": 22.99
-    },
-    {
-      "store": "New World",
-      "name": "Pams Finest European Duo Prosciutto & Milano Salami 80g",
-      "brand": NaN,
-      "old_price": 12.99,
-      "new_price": 8.99,
-      "change": -4.0,
-      "change_pct": -30.8,
-      "unit_type": "ea",
-      "price_per_kg": 112.38
-    },
-    {
-      "store": "New World",
-      "name": "Pams Finest Tasty Duo Smoked Prosciutto & Hot Italian Salami 80g",
-      "brand": NaN,
-      "old_price": 12.99,
-      "new_price": 8.99,
-      "change": -4.0,
-      "change_pct": -30.8,
-      "unit_type": "ea",
-      "price_per_kg": 112.38
-    },
-    {
-      "store": "New World",
-      "name": "Leader NZ Fish Cakes 12 x 60g",
-      "brand": NaN,
-      "old_price": 12.69,
-      "new_price": 8.89,
-      "change": -3.8,
-      "change_pct": -29.9,
-      "unit_type": "ea",
-      "price_per_kg": 12.35
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Manuka Smoked Ham 900g",
-      "brand": NaN,
-      "old_price": 18.75,
-      "new_price": 14.99,
-      "change": -3.76,
-      "change_pct": -20.1,
-      "unit_type": "ea",
-      "price_per_kg": 16.66
-    },
-    {
       "store": "PAK'nSAVE",
-      "name": "Shore Mariner Cooked & Peeled Prawns 400g",
-      "brand": NaN,
-      "old_price": 14.55,
-      "new_price": 10.99,
-      "change": -3.56,
-      "change_pct": -24.5,
-      "unit_type": "ea",
-      "price_per_kg": 27.48
-    },
-    {
-      "store": "New World",
-      "name": "United Fish Co Formed Crumbed Calamari Rings 500g",
-      "brand": NaN,
-      "old_price": 10.99,
-      "new_price": 7.49,
-      "change": -3.5,
-      "change_pct": -31.8,
-      "unit_type": "ea",
-      "price_per_kg": 14.98
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Manuka Smoked Chicken Rashers 350g",
-      "brand": NaN,
-      "old_price": 11.95,
-      "new_price": 8.49,
-      "change": -3.46,
-      "change_pct": -29.0,
-      "unit_type": "ea",
-      "price_per_kg": 24.26
-    },
-    {
-      "store": "New World",
-      "name": "Angel Bay Gourmet Beef Burger Patties 720g",
-      "brand": NaN,
-      "old_price": 16.39,
-      "new_price": 12.99,
-      "change": -3.4,
-      "change_pct": -20.7,
-      "unit_type": "ea",
-      "price_per_kg": 18.04
-    },
-    {
-      "store": "New World",
-      "name": "Angel Bay Gourmet Breakfast Beef Sausage Patties 500g",
-      "brand": NaN,
-      "old_price": 16.39,
-      "new_price": 12.99,
-      "change": -3.4,
-      "change_pct": -20.7,
-      "unit_type": "ea",
-      "price_per_kg": 25.98
-    },
-    {
-      "store": "New World",
-      "name": "Angel Bay Gourmet Beef & Cheese Burger Patties 720g",
-      "brand": NaN,
-      "old_price": 16.39,
-      "new_price": 12.99,
-      "change": -3.4,
-      "change_pct": -20.7,
-      "unit_type": "ea",
-      "price_per_kg": 18.04
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Manuka Smoked Middle Eye Bacon 500g",
-      "brand": NaN,
-      "old_price": 13.79,
-      "new_price": 10.49,
-      "change": -3.3,
-      "change_pct": -23.9,
-      "unit_type": "ea",
-      "price_per_kg": 20.98
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Ingham's Tempura Dino Chicken Nuggets 900g",
-      "brand": NaN,
-      "old_price": 13.99,
-      "new_price": 10.79,
-      "change": -3.2,
-      "change_pct": -22.9,
-      "unit_type": "ea",
-      "price_per_kg": 11.99
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Ingham's Crumbed Chicken Chipees 1kg",
-      "brand": NaN,
-      "old_price": 13.99,
-      "new_price": 10.79,
-      "change": -3.2,
-      "change_pct": -22.9,
-      "unit_type": "ea",
-      "price_per_kg": 10.79
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Ingham's Tempura Chicken Nuggets 1kg",
-      "brand": NaN,
-      "old_price": 13.99,
-      "new_price": 10.79,
-      "change": -3.2,
-      "change_pct": -22.9,
-      "unit_type": "ea",
-      "price_per_kg": 10.79
-    },
-    {
-      "store": "New World",
-      "name": "Vegie Delights Hot Dogs 300g",
-      "brand": NaN,
-      "old_price": 15.59,
-      "new_price": 12.49,
-      "change": -3.1,
-      "change_pct": -19.9,
-      "unit_type": "ea",
-      "price_per_kg": 4.16
-    },
-    {
-      "store": "New World",
-      "name": "Grandpa's Meat & Bacon Co. Manuka Smoked Streaky Bacon 250g",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 5.99,
-      "change": -3.0,
-      "change_pct": -33.4,
-      "unit_type": "ea",
-      "price_per_kg": 23.96
-    },
-    {
-      "store": "New World",
-      "name": "Freedom Farms Streaky Bacon 250g",
-      "brand": NaN,
-      "old_price": 15.45,
-      "new_price": 12.49,
-      "change": -2.96,
-      "change_pct": -19.2,
-      "unit_type": "ea",
-      "price_per_kg": 49.96
-    },
-    {
-      "store": "New World",
-      "name": "Pams Cooked & Peeled Prawns 300g",
-      "brand": NaN,
-      "old_price": 13.85,
-      "new_price": 10.99,
-      "change": -2.86,
-      "change_pct": -20.6,
-      "unit_type": "ea",
-      "price_per_kg": 36.63
-    },
-    {
-      "store": "New World",
-      "name": "Pams Raw Peeled Prawns 300g",
-      "brand": NaN,
-      "old_price": 13.79,
-      "new_price": 10.99,
-      "change": -2.8,
-      "change_pct": -20.3,
-      "unit_type": "ea",
-      "price_per_kg": 36.63
-    },
-    {
-      "store": "New World",
-      "name": "First Light Perfectly Aged Wagyu Beef Rump 250g",
-      "brand": NaN,
-      "old_price": 16.79,
-      "new_price": 13.99,
-      "change": -2.8,
-      "change_pct": -16.7,
-      "unit_type": "ea",
-      "price_per_kg": 55.96
-    },
-    {
-      "store": "New World",
-      "name": "Shore Mariner Seafood Marinara Mix 300g",
-      "brand": NaN,
-      "old_price": 11.25,
-      "new_price": 8.49,
-      "change": -2.76,
-      "change_pct": -24.5,
-      "unit_type": "ea",
-      "price_per_kg": 28.3
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Sweet & Smoky The Chicken Rub Free Range Butterflied Chicken 1.1kg",
-      "brand": NaN,
-      "old_price": 16.05,
-      "new_price": 13.49,
-      "change": -2.56,
-      "change_pct": -16.0,
-      "unit_type": "ea",
-      "price_per_kg": 12.26
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Manuka Honey & Rosemary Chicken 1.1kg",
-      "brand": NaN,
-      "old_price": 16.05,
-      "new_price": 13.49,
-      "change": -2.56,
-      "change_pct": -16.0,
-      "unit_type": "ea",
-      "price_per_kg": 12.26
-    },
-    {
-      "store": "New World",
-      "name": "Captains Choice Crumbed Fish Fingers 900g",
-      "brand": NaN,
-      "old_price": 13.99,
-      "new_price": 11.49,
-      "change": -2.5,
-      "change_pct": -17.9,
-      "unit_type": "ea",
-      "price_per_kg": 12.77
-    },
-    {
-      "store": "New World",
-      "name": "Captains Choice Crumbed Fish Portions 710g",
-      "brand": NaN,
-      "old_price": 13.99,
-      "new_price": 11.49,
-      "change": -2.5,
-      "change_pct": -17.9,
-      "unit_type": "ea",
-      "price_per_kg": 16.18
-    },
-    {
-      "store": "New World",
-      "name": "Shore Mariner Crumbed Fish 700g",
+      "name": "Shore Mariner Tuna Medallion 500g",
       "brand": NaN,
       "old_price": 11.99,
-      "new_price": 9.49,
-      "change": -2.5,
-      "change_pct": -20.9,
+      "new_price": 11.49,
+      "change": -0.5,
+      "change_pct": -4.2,
       "unit_type": "ea",
-      "price_per_kg": 13.56
-    },
-    {
-      "store": "New World",
-      "name": "Pams Value Raw Prawn Meat Pieces 500g",
-      "brand": NaN,
-      "old_price": 12.39,
-      "new_price": 9.99,
-      "change": -2.4,
-      "change_pct": -19.4,
-      "unit_type": "ea",
-      "price_per_kg": 19.98
-    },
-    {
-      "store": "New World",
-      "name": "Beehive Streaky Bacon 800g",
-      "brand": NaN,
-      "old_price": 21.79,
-      "new_price": 19.49,
-      "change": -2.3,
-      "change_pct": -10.6,
-      "unit_type": "ea",
-      "price_per_kg": 24.36
-    },
-    {
-      "store": "New World",
-      "name": "Sealord Orange Roughy Wholemeal Crumb Fish Fillets 320g",
-      "brand": NaN,
-      "old_price": 13.29,
-      "new_price": 10.99,
-      "change": -2.3,
-      "change_pct": -17.3,
-      "unit_type": "ea",
-      "price_per_kg": 34.34
-    },
-    {
-      "store": "New World",
-      "name": "Sealord New Zealand Dory Classic Crumb Fish Fillets 320g",
-      "brand": NaN,
-      "old_price": 13.29,
-      "new_price": 10.99,
-      "change": -2.3,
-      "change_pct": -17.3,
-      "unit_type": "ea",
-      "price_per_kg": 34.34
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Sliced Barbecue Chicken 250g",
-      "brand": NaN,
-      "old_price": 12.25,
-      "new_price": 9.99,
-      "change": -2.26,
-      "change_pct": -18.4,
-      "unit_type": "ea",
-      "price_per_kg": 39.96
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Sliced Tandoori Chicken 250g",
-      "brand": NaN,
-      "old_price": 12.25,
-      "new_price": 9.99,
-      "change": -2.26,
-      "change_pct": -18.4,
-      "unit_type": "ea",
-      "price_per_kg": 39.96
-    },
-    {
-      "store": "New World",
-      "name": "Sealord Hoki Bites with Korean Style Sauce 340g",
-      "brand": NaN,
-      "old_price": 12.95,
-      "new_price": 10.79,
-      "change": -2.16,
-      "change_pct": -16.7,
-      "unit_type": "ea",
-      "price_per_kg": 31.74
-    },
-    {
-      "store": "New World",
-      "name": "Sealord Hoki Gluten Free Crumb Fish Bites 350g",
-      "brand": NaN,
-      "old_price": 12.95,
-      "new_price": 10.79,
-      "change": -2.16,
-      "change_pct": -16.7,
-      "unit_type": "ea",
-      "price_per_kg": 30.83
-    },
-    {
-      "store": "New World",
-      "name": "Sealord Hoki Classic Crumb Fish Bites 400g",
-      "brand": NaN,
-      "old_price": 12.95,
-      "new_price": 10.79,
-      "change": -2.16,
-      "change_pct": -16.7,
-      "unit_type": "ea",
-      "price_per_kg": 26.98
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Tempura Battered Space Chicken Nuggets 900g",
-      "brand": NaN,
-      "old_price": 16.99,
-      "new_price": 14.89,
-      "change": -2.1,
-      "change_pct": -12.4,
-      "unit_type": "ea",
-      "price_per_kg": 16.54
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Tempura Battered Chicken Nuggets 900g",
-      "brand": NaN,
-      "old_price": 16.99,
-      "new_price": 14.89,
-      "change": -2.1,
-      "change_pct": -12.4,
-      "unit_type": "ea",
-      "price_per_kg": 16.54
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Crumbed Chicken Nuggets 900g",
-      "brand": NaN,
-      "old_price": 16.99,
-      "new_price": 14.89,
-      "change": -2.1,
-      "change_pct": -12.4,
-      "unit_type": "ea",
-      "price_per_kg": 16.54
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Manuka Smoked Rasher Bacon 800g",
-      "brand": NaN,
-      "old_price": 17.75,
-      "new_price": 15.69,
-      "change": -2.06,
-      "change_pct": -11.6,
-      "unit_type": "ea",
-      "price_per_kg": 19.61
+      "price_per_kg": 22.98
     }
   ],
   "price_increases": [
     {
       "store": "New World",
-      "name": "Beef Rump Steak kg",
+      "name": "Beef Skirt Steak kg",
       "brand": NaN,
-      "old_price": 24.99,
-      "new_price": 34.99,
-      "change": 10.0,
-      "change_pct": 40.0,
+      "old_price": 32.99,
+      "new_price": 33.99,
+      "change": 1.0,
+      "change_pct": 3.0,
       "unit_type": "kg",
-      "price_per_kg": 30.99
-    },
-    {
-      "store": "New World",
-      "name": "Boneless Chicken Thigh Fillets kg",
-      "brand": NaN,
-      "old_price": 18.99,
-      "new_price": 26.29,
-      "change": 7.3,
-      "change_pct": 38.4,
-      "unit_type": "kg",
-      "price_per_kg": 26.29
-    },
-    {
-      "store": "New World",
-      "name": "Ingham's Chicken Thigh Fillet Skin Off kg",
-      "brand": NaN,
-      "old_price": 18.99,
-      "new_price": 26.29,
-      "change": 7.3,
-      "change_pct": 38.4,
-      "unit_type": "kg",
-      "price_per_kg": 26.29
-    },
-    {
-      "store": "New World",
-      "name": "Lamb Steak kg",
-      "brand": NaN,
-      "old_price": 30.99,
-      "new_price": 36.99,
-      "change": 6.0,
-      "change_pct": 19.4,
-      "unit_type": "kg",
-      "price_per_kg": 30.99
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Whole Chicken with Garden Herbs Stuffing 1.5kg",
-      "brand": NaN,
-      "old_price": 15.99,
-      "new_price": 21.49,
-      "change": 5.5,
-      "change_pct": 34.4,
-      "unit_type": "ea",
-      "price_per_kg": 14.33
-    },
-    {
-      "store": "New World",
-      "name": "NZ Fresh Bone-In Pork Belly kg",
-      "brand": NaN,
-      "old_price": 20.99,
-      "new_price": 26.49,
-      "change": 5.5,
-      "change_pct": 26.2,
-      "unit_type": "kg",
-      "price_per_kg": 26.49
+      "price_per_kg": 33.99
     },
     {
       "store": "PAK'nSAVE",
-      "name": "Tegel Take Outs Nashville Style Free Range Chicken Portions 1kg",
+      "name": "Shore Mariner Mussel Meat 300g",
       "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 14.79,
-      "change": 5.3,
-      "change_pct": 55.8,
+      "old_price": 7.29,
+      "new_price": 7.49,
+      "change": 0.2,
+      "change_pct": 2.7,
       "unit_type": "ea",
-      "price_per_kg": 14.79
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Tegel Take Outs Louisiana Style Free Range Chicken Nuggets 750g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 14.79,
-      "change": 5.3,
-      "change_pct": 55.8,
-      "unit_type": "ea",
-      "price_per_kg": 19.72
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Tegel Take Outs Louisiana Style Free Range Chicken Portions 1kg",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 14.79,
-      "change": 5.3,
-      "change_pct": 55.8,
-      "unit_type": "ea",
-      "price_per_kg": 14.79
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Tegel Take Outs Memphis BBQ Style Free Range Chicken Strips 500g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 14.79,
-      "change": 5.3,
-      "change_pct": 55.8,
-      "unit_type": "ea",
-      "price_per_kg": 29.58
-    },
-    {
-      "store": "New World",
-      "name": "Leader Mediterranean Style Falafel 425g",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 14.09,
-      "change": 5.1,
-      "change_pct": 56.7,
-      "unit_type": "ea",
-      "price_per_kg": 3.32
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Cranberry & Apple Stuffing Frozen Boneless Roast Turkey 1.8kg",
-      "brand": NaN,
-      "old_price": 51.99,
-      "new_price": 56.99,
-      "change": 5.0,
-      "change_pct": 9.6,
-      "unit_type": "ea",
-      "price_per_kg": 31.66
-    },
-    {
-      "store": "New World",
-      "name": "Leader Southern Style Chicken Bites 500g",
-      "brand": NaN,
-      "old_price": 8.49,
-      "new_price": 13.45,
-      "change": 4.96,
-      "change_pct": 58.4,
-      "unit_type": "ea",
-      "price_per_kg": 2.69
-    },
-    {
-      "store": "New World",
-      "name": "Chicken Nibbles kg",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 13.59,
-      "change": 4.6,
-      "change_pct": 51.2,
-      "unit_type": "kg",
-      "price_per_kg": 13.59
-    },
-    {
-      "store": "New World",
-      "name": "NZ Pork Slices kg",
-      "brand": NaN,
-      "old_price": 20.99,
-      "new_price": 25.49,
-      "change": 4.5,
-      "change_pct": 21.4,
-      "unit_type": "kg",
-      "price_per_kg": 25.49
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Smoked Chicken 260g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 12.79,
-      "change": 4.0,
-      "change_pct": 45.5,
-      "unit_type": "ea",
-      "price_per_kg": 49.19
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Sliced Cajun Chicken 260g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 12.79,
-      "change": 4.0,
-      "change_pct": 45.5,
-      "unit_type": "ea",
-      "price_per_kg": 49.19
-    },
-    {
-      "store": "New World",
-      "name": "Bird & Barrow Chicken Thigh Fillet kg",
-      "brand": NaN,
-      "old_price": 24.99,
-      "new_price": 28.99,
-      "change": 4.0,
-      "change_pct": 16.0,
-      "unit_type": "kg",
-      "price_per_kg": 28.99
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Free Range Boneless Skinless Chicken Thighs kg",
-      "brand": NaN,
-      "old_price": 24.99,
-      "new_price": 28.99,
-      "change": 4.0,
-      "change_pct": 16.0,
-      "unit_type": "kg",
-      "price_per_kg": 28.99
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Sliced Roast Chicken 260g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 12.79,
-      "change": 4.0,
-      "change_pct": 45.5,
-      "unit_type": "ea",
-      "price_per_kg": 49.19
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Shredded Satay Flavoured Chicken 260g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 12.79,
-      "change": 4.0,
-      "change_pct": 45.5,
-      "unit_type": "ea",
-      "price_per_kg": 49.19
-    },
-    {
-      "store": "New World",
-      "name": "Mega Chicken Nibbles kg",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 12.99,
-      "change": 4.0,
-      "change_pct": 44.5,
-      "unit_type": "kg",
-      "price_per_kg": 12.99
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Shredded Roast Chicken 260g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 12.79,
-      "change": 4.0,
-      "change_pct": 45.5,
-      "unit_type": "ea",
-      "price_per_kg": 49.19
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Streaky Bacon 800g",
-      "brand": NaN,
-      "old_price": 17.99,
-      "new_price": 21.75,
-      "change": 3.76,
-      "change_pct": 20.9,
-      "unit_type": "ea",
-      "price_per_kg": 27.19
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Ol' Smokey Streaky Bacon 800g",
-      "brand": NaN,
-      "old_price": 17.99,
-      "new_price": 21.75,
-      "change": 3.76,
-      "change_pct": 20.9,
-      "unit_type": "ea",
-      "price_per_kg": 27.19
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Honey Cured Streaky Bacon 800g",
-      "brand": NaN,
-      "old_price": 17.99,
-      "new_price": 21.75,
-      "change": 3.76,
-      "change_pct": 20.9,
-      "unit_type": "ea",
-      "price_per_kg": 27.19
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Fresh Whole Chicken Bag kg",
-      "brand": NaN,
-      "old_price": 9.99,
-      "new_price": 13.55,
-      "change": 3.56,
-      "change_pct": 35.6,
-      "unit_type": "kg",
-      "price_per_kg": 13.55
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Free Range Danish Streaky Bacon 250g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.99,
-      "change": 3.5,
-      "change_pct": 36.9,
-      "unit_type": "ea",
-      "price_per_kg": 51.96
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Free Range Danish Eye Bacon 250g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.85,
-      "change": 3.36,
-      "change_pct": 35.4,
-      "unit_type": "ea",
-      "price_per_kg": 51.4
-    },
-    {
-      "store": "New World",
-      "name": "Lets Eat Plant-Based Golden Nuggets 400g",
-      "brand": NaN,
-      "old_price": 11.49,
-      "new_price": 14.55,
-      "change": 3.06,
-      "change_pct": 26.6,
-      "unit_type": "ea",
-      "price_per_kg": 3.64
-    },
-    {
-      "store": "New World",
-      "name": "Lets Eat Plant-Based Burger Patties 400g",
-      "brand": NaN,
-      "old_price": 11.49,
-      "new_price": 14.55,
-      "change": 3.06,
-      "change_pct": 26.6,
-      "unit_type": "ea",
-      "price_per_kg": 3.64
-    },
-    {
-      "store": "New World",
-      "name": "Lets Eat Plant-Based Southern Style Bites 400g",
-      "brand": NaN,
-      "old_price": 11.49,
-      "new_price": 14.55,
-      "change": 3.06,
-      "change_pct": 26.6,
-      "unit_type": "ea",
-      "price_per_kg": 3.64
-    },
-    {
-      "store": "New World",
-      "name": "Lets Eat Plant-Based Tasty Tenders 400g",
-      "brand": NaN,
-      "old_price": 11.49,
-      "new_price": 14.55,
-      "change": 3.06,
-      "change_pct": 26.6,
-      "unit_type": "ea",
-      "price_per_kg": 3.64
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Angel Bay Gourmet Breakfast Beef Sausage Patties 500g",
-      "brand": NaN,
-      "old_price": 11.99,
-      "new_price": 14.99,
-      "change": 3.0,
-      "change_pct": 25.0,
-      "unit_type": "ea",
-      "price_per_kg": 29.98
-    },
-    {
-      "store": "New World",
-      "name": "Prime Beef Mince kg",
-      "brand": NaN,
-      "old_price": 19.99,
-      "new_price": 22.99,
-      "change": 3.0,
-      "change_pct": 15.0,
-      "unit_type": "kg",
-      "price_per_kg": 22.99
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Angel Bay Gourmet Beef Burger Patties 720g",
-      "brand": NaN,
-      "old_price": 11.99,
-      "new_price": 14.99,
-      "change": 3.0,
-      "change_pct": 25.0,
-      "unit_type": "ea",
-      "price_per_kg": 20.82
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Angel Bay Gourmet Beef & Cheese Burger Patties 720g",
-      "brand": NaN,
-      "old_price": 11.99,
-      "new_price": 14.99,
-      "change": 3.0,
-      "change_pct": 25.0,
-      "unit_type": "ea",
-      "price_per_kg": 20.82
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Traditional Aged Chorizo Salami 200g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 61.95
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Mini Peperoni Salami 300g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 41.3
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Dutch Salami 300g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 41.3
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Chorizo 300g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 41.3
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Italian Salami 300g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 41.3
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Mini Danish Salami 300g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 41.3
-    },
-    {
-      "store": "New World",
-      "name": "Verkerks Peppered Hungarian Salami 200g",
-      "brand": NaN,
-      "old_price": 9.49,
-      "new_price": 12.39,
-      "change": 2.9,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 61.95
-    },
-    {
-      "store": "New World",
-      "name": "Regal Classic Hot Smoked Salmon Portion 100g",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 11.79,
-      "change": 2.8,
-      "change_pct": 31.1,
-      "unit_type": "ea",
-      "price_per_kg": 117.9
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Fresh Free Range Smoked Chicken Breast 300g",
-      "brand": NaN,
-      "old_price": 10.79,
-      "new_price": 13.59,
-      "change": 2.8,
-      "change_pct": 25.9,
-      "unit_type": "ea",
-      "price_per_kg": 45.3
-    },
-    {
-      "store": "New World",
-      "name": "Regal Mixed Pepper & Spices Hot Smoked Salmon Portion 100g",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 11.79,
-      "change": 2.8,
-      "change_pct": 31.1,
-      "unit_type": "ea",
-      "price_per_kg": 117.9
-    },
-    {
-      "store": "New World",
-      "name": "Regal Double Manuka Hot Smoked Salmon Portion 100g",
-      "brand": NaN,
-      "old_price": 8.99,
-      "new_price": 11.79,
-      "change": 2.8,
-      "change_pct": 31.1,
-      "unit_type": "ea",
-      "price_per_kg": 117.9
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Honey Baked Ham Off The Bone 250g",
-      "brand": NaN,
-      "old_price": 8.49,
-      "new_price": 11.09,
-      "change": 2.6,
-      "change_pct": 30.6,
-      "unit_type": "ea",
-      "price_per_kg": 44.36
-    },
-    {
-      "store": "New World",
-      "name": "Birds Eye Deli Crisp Light Batter New Zealand Whiting 250g",
-      "brand": NaN,
-      "old_price": 8.79,
-      "new_price": 11.35,
-      "change": 2.56,
-      "change_pct": 29.1,
-      "unit_type": "ea",
-      "price_per_kg": 45.4
+      "price_per_kg": 24.97
     }
   ],
   "new_products": [
     {
-      "store": "PAK'nSAVE",
-      "name": "Beef Olives kg",
-      "brand": NaN,
-      "price": 26.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Craft Lamb & Thyme Sausages 6pk",
-      "brand": NaN,
-      "price": 10.59,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hawkes Bay Sausage Company Venison Sausages kg",
-      "brand": NaN,
-      "price": 16.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "NZ Diced Pork kg",
-      "brand": NaN,
-      "price": 21.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Brink's Medium Whole Chicken 1.5kg",
-      "brand": NaN,
-      "price": 13.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Pams Shaved Beef Pastrami 100g",
-      "brand": NaN,
-      "price": 4.35,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Manuka Smoked Middle Eye Bacon 250g",
-      "brand": NaN,
-      "price": 7.49,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Beehive Frankfurters 1kg",
-      "brand": NaN,
-      "price": 12.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Verkerks Mild Dutch Lunchbox Salami 100g",
-      "brand": NaN,
-      "price": 3.49,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Cheese & Bacon Sausages 1kg",
+      "store": "New World",
+      "name": "Harris Farms Pork Mince 400g",
       "brand": NaN,
       "price": 9.99,
       "unit_type": "ea"
     },
     {
-      "store": "PAK'nSAVE",
-      "name": "Skin On Bone In Portions Vsp Salmon kg",
+      "store": "New World",
+      "name": "Pestell's Dry Cured Manuka Smoked Streaky Bacon 250g",
       "brand": NaN,
-      "price": 60.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Grandpa's Meat & Bacon Co. Manuka Smoked Streaky Bacon 1kg",
-      "brand": NaN,
-      "price": 17.99,
+      "price": 9.79,
       "unit_type": "ea"
     },
     {
-      "store": "PAK'nSAVE",
-      "name": "Farmland Bacon Bones kg",
+      "store": "New World",
+      "name": "Pams Chinese Style Pork Belly Bites 400g",
       "brand": NaN,
-      "price": 11.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Lamb Loin Chops kg",
-      "brand": NaN,
-      "price": 28.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Meat Street Classic Beef Burgers 4 x 100g",
-      "brand": NaN,
-      "price": 8.39,
+      "price": 12.29,
       "unit_type": "ea"
     },
     {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Craft Sliced Ham Off The Bone 250g",
+      "store": "New World",
+      "name": "Tegel Free Range New Zealand Chicken Garlic & Herb Sausages 6pk",
       "brand": NaN,
-      "price": 10.15,
+      "price": 7.69,
       "unit_type": "ea"
     },
     {
-      "store": "PAK'nSAVE",
+      "store": "New World",
+      "name": "Brink's Honey Soy Chicken Kebabs 5pk",
+      "brand": NaN,
+      "price": 9.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
       "name": "Hawkes Bay Sausage Company Pork Sausages kg",
       "brand": NaN,
-      "price": 16.49,
+      "price": 15.79,
       "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Wilson Hellaby Teriyaki Flavoured Pork Loin Steak kg",
-      "brand": NaN,
-      "price": 23.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Regal Epicurean Original Hot Smoked Salmon 125g",
-      "brand": NaN,
-      "price": 12.15,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Boneless Chicken Thigh Fillets kg",
-      "brand": NaN,
-      "price": 22.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Ingham's Sweet & Smokey BBQ Butterfly Chicken 1.1kg",
-      "brand": NaN,
-      "price": 12.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Beard Brothers Rum & Que Pitmaster Series Pork Rib Rocker Sausages 500g",
-      "brand": NaN,
-      "price": 12.79,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Farmland Sliced Roast Beef Small Pre-Pack kg",
-      "brand": NaN,
-      "price": 47.9,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Tegel Free Range Meal Maker Shredded Sweet Chilli Chicken 100g",
-      "brand": NaN,
-      "price": 5.89,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Verkerks Pepperoni Salami kg",
-      "brand": NaN,
-      "price": 35.9,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Silver Fern Farms New Zealand Grass-Fed Beef Flat-Iron Steaks 220g",
-      "brand": NaN,
-      "price": 15.29,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "PrePacked Deep Sea Cod Fillets kg",
-      "brand": NaN,
-      "price": 31.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Aoraki Smokehouse Original Artisan Cold Smoked Salmon Slices 100g",
-      "brand": NaN,
-      "price": 14.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Plan*t Hemp Chick*n shredded Pieces 250g",
-      "brand": NaN,
-      "price": 12.35,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hawkes Bay Sausage Company Lamb & Mint Sausages kg",
-      "brand": NaN,
-      "price": 16.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Family Meatballs 400g",
-      "brand": NaN,
-      "price": 8.39,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "NZ Lamb Forequarter Roast kg",
-      "brand": NaN,
-      "price": 18.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Primo Smallgoods Kransky 200g",
-      "brand": NaN,
-      "price": 5.55,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Chicken Tenderloins kg",
-      "brand": NaN,
-      "price": 22.69,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Farmland Sliced Luncheon Small Pre-Pack kg",
-      "brand": NaN,
-      "price": 20.9,
-      "unit_type": "kg"
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Chargrill Chicken Steaks 4pk",
-      "brand": NaN,
-      "price": 9.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Ingham's Garlic & Herb Butterfly Chicken 1.1kg",
-      "brand": NaN,
-      "price": 12.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Whole Perch ea",
-      "brand": NaN,
-      "price": 13.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "WD King Prepacked Salmon Fillets Bone Out kg",
-      "brand": NaN,
-      "price": 66.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Pams Value Precooked Middle Bacon 700g",
-      "brand": NaN,
-      "price": 14.45,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Mild Chorizo 150g",
-      "brand": NaN,
-      "price": 6.59,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Beard Brothers Kiwi Classic Pork & Cress Sausages 500g",
-      "brand": NaN,
-      "price": 12.79,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Pams Honey & Soy Chicken Kebabs 5pk",
-      "brand": NaN,
-      "price": 6.99,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Tasmania Bone In Salmon Fillet kg",
-      "brand": NaN,
-      "price": 56.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Bulk Beef Rump Steak kg",
-      "brand": NaN,
-      "price": 34.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Pams Sage & Onion Stuffed Chicken 1.5kg",
-      "brand": NaN,
-      "price": 15.15,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Frozen Whole Golden Pompano Fish kg",
-      "brand": NaN,
-      "price": 18.99,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Beef Rump Steak kg",
-      "brand": NaN,
-      "price": 34.49,
-      "unit_type": "kg"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Hellers Honey Baked Ham Off The Bone 250g",
-      "brand": NaN,
-      "price": 10.15,
-      "unit_type": "ea"
-    },
-    {
-      "store": "PAK'nSAVE",
-      "name": "Beef Eyeside Roast kg",
-      "brand": NaN,
-      "price": 24.99,
-      "unit_type": "kg"
-    }
-  ],
-  "dropped_products": [
-    {
-      "store": "New World",
-      "name": "Primo Smallgoods Hot Sopressa Salami 200g",
-      "brand": NaN,
-      "price": 8.99
-    },
-    {
-      "store": "New World",
-      "name": "Beehive Honey Baked Ham 800g",
-      "brand": NaN,
-      "price": 16.99
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Street Eats Jalapeno & Cheese Loaded Dogs 4pk",
-      "brand": NaN,
-      "price": 9.19
-    },
-    {
-      "store": "New World",
-      "name": "Pams Original Chicken Oven Ready 1.5kg",
-      "brand": NaN,
-      "price": 20.99
-    },
-    {
-      "store": "New World",
-      "name": "Sage Deli Crispy Jackfruit Burger Patties 4 x 100g",
-      "brand": NaN,
-      "price": 12.49
-    },
-    {
-      "store": "New World",
-      "name": "Beehive Loin Nw Ham kg",
-      "brand": NaN,
-      "price": 17.99
-    },
-    {
-      "store": "New World",
-      "name": "Pams Spicy BBQ Pork Ribs 600g",
-      "brand": NaN,
-      "price": 12.79
-    },
-    {
-      "store": "New World",
-      "name": "Brink's Smoked Boneless Chicken Breast 1kg",
-      "brand": NaN,
-      "price": 26.49
     },
     {
       "store": "New World",
       "name": "Aoraki Smokehouse Cold Smoked Blackcurrant With Kamahi Honey Salmon 100g",
       "brand": NaN,
-      "price": 15.35
+      "price": 13.49,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Tegel Take Outs Louisiana Style Free Range Chicken Burgers 4pk",
+      "name": "Pams Spicy BBQ Pork Ribs 600g",
       "brand": NaN,
-      "price": 9.99
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Meal Maker Shredded Flame Grilled Style Chicken 100g",
-      "brand": NaN,
-      "price": 6.19
+      "price": 12.79,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
       "name": "Meat Street Classic Beef Rissoles 8 x 50g",
       "brand": NaN,
-      "price": 7.99
+      "price": 7.99,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Pams Sage & Onion Stuffed Chicken Oven Ready 1.5kg",
+      "name": "Pams Saveloys 1kg",
       "brand": NaN,
-      "price": 20.99
+      "price": 10.89,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Primo Smallgoods Pepperoni Salami 200g",
+      "name": "Shore Mariner Cajun Squid 360g",
       "brand": NaN,
-      "price": 8.99
+      "price": 10.35,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Hellers Craft Country Pork Sausages 6pk",
+      "name": "Tegel Free Range New Zealand Chicken Original Sausages 6pk",
       "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Meat Street Classic Lamb Rissoles 8 x 50g",
-      "brand": NaN,
-      "price": 7.99
-    },
-    {
-      "store": "New World",
-      "name": "Southern Ocean New Zealand King Salmon Pieces 150g",
-      "brand": NaN,
-      "price": 14.19
-    },
-    {
-      "store": "New World",
-      "name": "Silver Fern Farms Beef and Venison with Chilli and Lime Burgers 500g",
-      "brand": NaN,
-      "price": 15.99
-    },
-    {
-      "store": "New World",
-      "name": "Pams Shredded Roast Chicken 260g",
-      "brand": NaN,
-      "price": 9.29
-    },
-    {
-      "store": "New World",
-      "name": "Hawkes Bay Sausage Company Beef Sausages kg",
-      "brand": NaN,
-      "price": 15.79
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Homegrown Lamb BBQ Rub Sausages 6pk",
-      "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Pams Tender Basted Chicken Drums 2kg",
-      "brand": NaN,
-      "price": 14.55
-    },
-    {
-      "store": "New World",
-      "name": "Fry's Plant-Based Vegan Popcorn Chick'n 270g",
-      "brand": NaN,
-      "price": 11.19
-    },
-    {
-      "store": "New World",
-      "name": "Turk's Spicy Buffalo Chicken Wings 1kg",
-      "brand": NaN,
-      "price": 11.99
-    },
-    {
-      "store": "New World",
-      "name": "Harris Farms Beef Mince 400g",
-      "brand": NaN,
-      "price": 9.99
-    },
-    {
-      "store": "New World",
-      "name": "Harris Farms Beef Burger Patties MAP 320g",
-      "brand": NaN,
-      "price": 10.49
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Old Fashioned Beef Sausages 6pk",
-      "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Meat Street Hot Honey Pork Belly Strips 270g",
-      "brand": NaN,
-      "price": 9.99
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Street Eats Barbecue Pork Loaded Dogs 4pk",
-      "brand": NaN,
-      "price": 9.19
-    },
-    {
-      "store": "New World",
-      "name": "Country Pride Ham & Chicken Flavoured Premium Luncheon 200g",
-      "brand": NaN,
-      "price": 5.89
-    },
-    {
-      "store": "New World",
-      "name": "Pams Sliced Cajun Chicken 260g",
-      "brand": NaN,
-      "price": 9.29
-    },
-    {
-      "store": "New World",
-      "name": "Mince Pork kg",
-      "brand": NaN,
-      "price": 22.99
-    },
-    {
-      "store": "New World",
-      "name": "Harris Farms Pork Jalapeno 'n Cheddar Sausage 420g",
-      "brand": NaN,
-      "price": 10.99
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Shaved Beef Pastrami 100g",
-      "brand": NaN,
-      "price": 5.25
-    },
-    {
-      "store": "New World",
-      "name": "Hawkes Bay Sausage Company Venison Sausages kg",
-      "brand": NaN,
-      "price": 15.79
-    },
-    {
-      "store": "New World",
-      "name": "Tegel Free Range Honey Soy Chicken Kebabs 6pk",
-      "brand": NaN,
-      "price": 9.99
-    },
-    {
-      "store": "New World",
-      "name": "Pams Smoky BBQ Pork Ribs 600g",
-      "brand": NaN,
-      "price": 12.79
-    },
-    {
-      "store": "New World",
-      "name": "Waitoa Homestyle Free Range Crunchy Chicken Tenders 700g",
-      "brand": NaN,
-      "price": 16.55
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Lamb & Thyme Sausages 6pk",
-      "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Venison Sausages 6pk",
-      "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Turk's Free Range Filipino Pinoy Barbecue Chicken Drumsticks 1kg",
-      "brand": NaN,
-      "price": 10.49
-    },
-    {
-      "store": "New World",
-      "name": "Hellers Craft Angus Beef Burgers 4pk",
-      "brand": NaN,
-      "price": 11.49
-    },
-    {
-      "store": "New World",
-      "name": "Hutton's Shaved Manuka Smoked Leg Ham 300g",
-      "brand": NaN,
-      "price": 6.49
+      "price": 7.69,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
       "name": "Harris Farms Beef Meatballs 360g",
       "brand": NaN,
-      "price": 11.79
+      "price": 11.79,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Pams Frozen Whole Chicken Medium 1.5kg",
+      "name": "Pams Original Chicken Oven Ready 1.5kg",
       "brand": NaN,
-      "price": 11.75
+      "price": 15.99,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Hellers NZ Free Farmed Shaved Champagne Ham 100g",
+      "name": "Harris Farms Beef Burger Patties MAP 320g",
       "brand": NaN,
-      "price": 5.25
+      "price": 10.49,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Hellers Craft Beer & Porter Sausages 6pk",
+      "name": "Hawkes Bay Sausage Company Venison Sausages kg",
       "brand": NaN,
-      "price": 11.49
+      "price": 15.79,
+      "unit_type": "kg"
+    },
+    {
+      "store": "New World",
+      "name": "Southern Ocean New Zealand King Salmon Pieces 150g",
+      "brand": NaN,
+      "price": 14.19,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Brink's Satay Chicken Kebabs 5pk",
+      "brand": NaN,
+      "price": 9.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Tender Basted Chicken Drums 2kg",
+      "brand": NaN,
+      "price": 14.55,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Frozen Whole Chicken Large 1.9kg",
+      "brand": NaN,
+      "price": 14.05,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Shaved Beef Pastrami 100g",
+      "brand": NaN,
+      "price": 5.05,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Tegel Frozen Whole Chicken 950g",
+      "brand": NaN,
+      "price": 10.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Ghiotti Salchichon 70g",
+      "brand": NaN,
+      "price": 9.29,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "First Light Slow Cooked Manuka Smoked BBQ Wagyu Brisket 350g",
+      "brand": NaN,
+      "price": 19.85,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Beard Brothers Hunters Venison Boerewors Sausages 450g",
+      "brand": NaN,
+      "price": 12.09,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Shredded Roast Chicken 260g",
+      "brand": NaN,
+      "price": 9.29,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Smoky BBQ Pork Ribs 600g",
+      "brand": NaN,
+      "price": 12.79,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Sliced Cajun Chicken 260g",
+      "brand": NaN,
+      "price": 9.29,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Harris Farms Beef N Pork Mince 400g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Hellers Sliced Roast Chicken 250g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Brink's Sweet Sriracha Chilli Chicken Kebabs 5pk",
+      "brand": NaN,
+      "price": 9.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Cocktail Sausages 1kg",
+      "brand": NaN,
+      "price": 10.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Turk's Free Range Filipino Pinoy Barbecue Chicken Drumsticks 1kg",
+      "brand": NaN,
+      "price": 10.49,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Beard Brothers Beef & Smokey Bacon Sausages 500g",
+      "brand": NaN,
+      "price": 12.49,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
       "name": "Primo Smallgoods Danish Salami 200g",
       "brand": NaN,
-      "price": 8.99
+      "price": 9.99,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
-      "name": "Waitoa Homestyle Free Range Crunchy Chicken Burgers 650g",
+      "name": "Hellers Craft Spanish Chorizo Sausages 200g",
       "brand": NaN,
-      "price": 16.55
+      "price": 5.49,
+      "unit_type": "ea"
     },
     {
       "store": "New World",
+      "name": "Tegel Frozen Whole Chicken 1.35kg",
+      "brand": NaN,
+      "price": 11.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Bostock Brothers Lightly Seasoned Organic Frozen Chicken Bites 330g",
+      "brand": NaN,
+      "price": 15.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Hellers Shredded Roast Chicken 250g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Harris Farms Beef Mince 400g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Fry's Plant-Based Vegan Popcorn Chick'n 270g",
+      "brand": NaN,
+      "price": 11.19,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Frankfurters 1kg",
+      "brand": NaN,
+      "price": 10.89,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Tender Basted Chicken Portions 2kg",
+      "brand": NaN,
+      "price": 16.35,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Fry's Plant-Based Vegan Smoked Hot Dogs 240g",
+      "brand": NaN,
+      "price": 11.19,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Meat Street Hot Honey Pork Belly Strips 270g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Pams Free Range Boneless Skinless Chicken Breast 400g",
+      "brand": NaN,
+      "price": 9.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Beard Brothers Old School Pork Sausages 500g",
+      "brand": NaN,
+      "price": 12.49,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Meat Street Classic Lamb Rissoles 8 x 50g",
+      "brand": NaN,
+      "price": 7.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Tegel Chicken Drums 5kg",
+      "brand": NaN,
+      "price": 34.99,
+      "unit_type": "ea"
+    },
+    {
+      "store": "New World",
+      "name": "Tonzu Organic Smoky Horopito Plant-Based Chunky Sausages 300g",
+      "brand": NaN,
+      "price": 10.75,
+      "unit_type": "ea"
+    }
+  ],
+  "dropped_products": [
+    {
+      "store": "PAK'nSAVE",
+      "name": "Chicken Drumsticks kg",
+      "brand": NaN,
+      "price": 6.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Lamb Forequarter Roast kg",
+      "brand": NaN,
+      "price": 18.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Craft Venison Sausages 6pk",
+      "brand": NaN,
+      "price": 10.59
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tonzu Organic Italian Herb Plant Based Sausages 300g",
+      "brand": NaN,
+      "price": 9.89
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Plan*t Tasty Sage & Onion Sausages 275g",
+      "brand": NaN,
+      "price": 11.75
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Street Eats Jalapeno & Cheese Loaded Dogs 4pk",
+      "brand": NaN,
+      "price": 8.05
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Campbell's Butchery Sausage Meat 450g",
+      "brand": NaN,
+      "price": 5.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Diced Chicken kg",
+      "brand": NaN,
+      "price": 19.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Snapper Steaks Fresh kg",
+      "brand": NaN,
+      "price": 35.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tegel Free Range Chicken Italian Wraps 4pk",
+      "brand": NaN,
+      "price": 10.29
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Aoraki Smokehouse Original Artisan Cold Smoked Salmon Slices 100g",
+      "brand": NaN,
+      "price": 14.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tegel Free Range Meal Maker Sliced Roast Chicken 260g",
+      "brand": NaN,
+      "price": 8.49
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers NZ Free Farmed Shaved Champagne Ham 100g",
+      "brand": NaN,
+      "price": 4.59
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Chicken Livers kg",
+      "brand": NaN,
+      "price": 21.49
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Premium Beef Mince kg",
+      "brand": NaN,
+      "price": 25.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Cross Cut Beef Blade Steak kg",
+      "brand": NaN,
+      "price": 27.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Pork Slices kg",
+      "brand": NaN,
+      "price": 26.39
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Lamb Shanks (Knuckles) kg",
+      "brand": NaN,
+      "price": 26.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Leckies White Pudding kg",
+      "brand": NaN,
+      "price": 20.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Ham & Chicken Luncheon kg",
+      "brand": NaN,
+      "price": 11.9
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beef Steak & Kidney kg",
+      "brand": NaN,
+      "price": 26.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Whole Trevally ea",
+      "brand": NaN,
+      "price": 19.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Trusty BBQ Pre-Cooked Sausages 1kg",
+      "brand": NaN,
+      "price": 12.49
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Verkerks Mini Peperoni Salami 300g",
+      "brand": NaN,
+      "price": 9.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Manuka Smoked Rasher Bacon 800g",
+      "brand": NaN,
+      "price": 14.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Pork & Pineapple Patties kg",
+      "brand": NaN,
+      "price": 20.79
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "United Fish Co Whole Sanma 60-70g 1kg",
+      "brand": NaN,
+      "price": 17.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Protein+ Country Pork Sausages 450g",
+      "brand": NaN,
+      "price": 11.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Boneless Pork Slices kg",
+      "brand": NaN,
+      "price": 29.49
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Pieter's Italian Salami 250g",
+      "brand": NaN,
+      "price": 5.69
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Craft Jumbo Classic Brats 4pk",
+      "brand": NaN,
+      "price": 8.05
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Whole Perch ea",
+      "brand": NaN,
+      "price": 13.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Pams Streaky Bacon 500g",
+      "brand": NaN,
+      "price": 10.35
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Bulk Gravy Beef kg",
+      "brand": NaN,
+      "price": 30.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tasmania Bone In Salmon Fillet kg",
+      "brand": NaN,
+      "price": 56.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beehive Shaved Beef Pastrami 100g",
+      "brand": NaN,
+      "price": 4.39
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beef Scotch Fillet Steak kg",
+      "brand": NaN,
+      "price": 48.99
+    },
+    {
+      "store": "PAK'nSAVE",
       "name": "Tegel Free Range New Zealand Chicken Mince 500g",
       "brand": NaN,
-      "price": 11.49
+      "price": 10.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Campbell's Butchery Beef Flavoured Sausages kg",
+      "brand": NaN,
+      "price": 13.79
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beard Brothers Old School Beef Sausages 500g",
+      "brand": NaN,
+      "price": 12.79
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Primo Smallgoods Cheese Kransky 200g",
+      "brand": NaN,
+      "price": 5.55
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Hellers Trusty BBQ Pre-Cooked Sausages 4kg",
+      "brand": NaN,
+      "price": 31.59
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Regal Epicurean Original Hot Smoked Salmon 125g",
+      "brand": NaN,
+      "price": 12.15
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tegel Fresh Free Range Smoked Chicken Breast 300g",
+      "brand": NaN,
+      "price": 10.69
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beehive Mild Biersticks 150g",
+      "brand": NaN,
+      "price": 4.69
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Beef Skirt Steak kg",
+      "brand": NaN,
+      "price": 29.49
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Bulk Chicken Drumsticks kg",
+      "brand": NaN,
+      "price": 6.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Tegel Free Range Chicken Mexican Wraps 4pk",
+      "brand": NaN,
+      "price": 10.29
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "NZ Beef Bolar Roast kg",
+      "brand": NaN,
+      "price": 25.99
+    },
+    {
+      "store": "PAK'nSAVE",
+      "name": "Premier Precooked Original Sausages 1kg",
+      "brand": NaN,
+      "price": 14.29
     }
   ]
 }
